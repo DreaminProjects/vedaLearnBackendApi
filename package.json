@@ -6,7 +6,10 @@
   "scripts": {
     "test": "jest --verbose --detectOpenHandles",
     "dev": "nodemon index.js",
-    "start:test": "cross-env NODE_ENV=test node index.js"
+    "start:test": "cross-env NODE_ENV=test node index.js",
+    "start": "node index.js",
+    "seed": "node scripts/seedLanguages.js",
+    "test:language": "jest tests/languageApi.test.js --verbose"
   },
   "keywords": [],
   "author": "",
